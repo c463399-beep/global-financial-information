@@ -12,7 +12,7 @@ If a symbol or field is missing, the page says **not available**. Nothing is fil
 
 ## Refresh
 
-[`.github/workflows/pages.yml`](.github/workflows/pages.yml) runs on a schedule every 4 hours, on `workflow_dispatch`, and on every push to `main`. It fetches Yahoo quotes and the Nasdaq most-active list, builds `site/`, and deploys with `actions/upload-pages-artifact` and `actions/deploy-pages`. The Nasdaq section is part of that same build, so it refreshes on the 4-hour schedule.
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml) runs on a schedule every 2 hours, on `workflow_dispatch`, and on every push to `main`. It fetches Yahoo quotes and the Nasdaq most-active list, builds `site/`, and deploys with `actions/upload-pages-artifact` and `actions/deploy-pages`. The Nasdaq section is part of that same build, so it refreshes on the 2-hour schedule.
 
 GitHub Pages has to use **GitHub Actions** as the source. In the repo: **Settings → Pages → Build and deployment → Source → GitHub Actions**.
 

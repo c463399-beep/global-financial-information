@@ -2,9 +2,9 @@ name: Refresh and deploy
 
 on:
   schedule:
-    # Every 4 hours, UTC. GitHub may start the run a few minutes late.
+    # Every 2 hours, UTC. GitHub may start the run a few minutes late.
     # One build refreshes the whole site, including the Nasdaq most-active section.
-    - cron: "0 */4 * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
   push:
     branches:
