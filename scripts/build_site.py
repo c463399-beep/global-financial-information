@@ -756,7 +756,7 @@ def fetch_nasdaq_most_active(sleep_s: float = 0.12, limit: int = NASDAQ_LIMIT) -
 
     Individual large prints are not used. Nasdaq's realtime-trades endpoint
     is empty outside the session and is one symbol at a time, so it cannot
-    supply the largest prints of the latest session on a 4-hour refresh.
+    supply the largest prints of the latest session on a 2-hour refresh.
     """
     result = {
         "ok": False,
@@ -929,7 +929,7 @@ def render_markets(
   <footer>
     <p>Index, FX, commodity, crypto, yield, and VIX cards: Yahoo Finance chart API (<span class="mono">v8/finance/chart</span>, range 1mo, interval 1d). Daily change is the last price minus the previous session's daily close.</p>
     <p>Nasdaq section: most active by dollar volume, not single trades. Prices and the ranking come from Nasdaq market movers. Exchange, instrument, and share volume come from the Nasdaq quote page. A missing figure is left as not available.</p>
-    <p>Last updated {escape(updated_text)}. Times are Hong Kong time. Pages, including the Nasdaq section, are rebuilt every 4 hours by GitHub Actions.</p>
+    <p>Last updated {escape(updated_text)}. Times are Hong Kong time. Pages, including the Nasdaq section, are rebuilt every 2 hours by GitHub Actions.</p>
   </footer>
 </main>
 </body>

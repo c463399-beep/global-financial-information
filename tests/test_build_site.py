@@ -127,6 +127,7 @@ class RenderTests(unittest.TestCase):
         html = render_markets(groups, datetime(2026, 10, 20, 6, 0, tzinfo=timezone.utc))
         self.assertIn("Last updated", html)
         self.assertIn("2026-10-20 14:00 HKT", html)
+        self.assertIn("rebuilt every 2 hours", html)
         self.assertIn('href="tencent/"', html)
         for _, items in SECTIONS:
             for _, symbol in items:
